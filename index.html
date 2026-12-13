@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to ask for a referral without looking desperate? | shiv4ngi.decodes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f1e9;
+    --paper:#fffdf9;
+    --ink:#1b1a17;
+    --muted:#6b665d;
+    --line:#e4dccf;
+    --accent:#e2512b;
+    --accent-soft:#fde6dc;
+    --green:#1f7a4d;
+    --green-soft:#e2f2e8;
+    --red:#b3261e;
+    --red-soft:#fbe4e2;
+    --code:#1e1d1a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Manrope",system-ui,sans-serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px;margin:0 auto;padding:48px 22px 64px}
+
+  /* Header */
+  .brand{
+    display:inline-flex;align-items:center;gap:10px;
+    font-weight:700;font-size:14px;letter-spacing:.04em;
+    background:var(--ink);color:#fff;
+    padding:8px 14px;border-radius:999px;
+  }
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  h1{
+    font-family:"Fraunces",Georgia,serif;
+    font-weight:800;
+    font-size:clamp(34px,6vw,56px);
+    line-height:1.05;
+    letter-spacing:-.02em;
+    margin:22px 0 16px;
+  }
+  h1 em{font-style:normal;color:var(--accent)}
+  .lede{font-size:19px;color:var(--muted);max-width:620px}
+
+  .stat{
+    margin:32px 0 8px;
+    display:flex;gap:18px;align-items:center;
+    background:var(--paper);border:1px solid var(--line);
+    border-left:5px solid var(--accent);
+    border-radius:14px;padding:18px 22px;
+  }
+  .stat b{
+    font-family:"Fraunces",serif;font-size:34px;line-height:1;color:var(--accent);
+    white-space:nowrap;
+  }
+  .stat p{font-size:16px;color:var(--ink)}
+
+  /* Sections */
+  section{margin-top:52px}
+  .label{
+    font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--accent);margin-bottom:8px;
+  }
+  h2{
+    font-family:"Fraunces",Georgia,serif;font-weight:600;
+    font-size:30px;line-height:1.15;letter-spacing:-.01em;margin-bottom:20px;
+  }
+
+  /* Practices */
+  .practices{list-style:none;display:grid;gap:12px;counter-reset:p}
+  .practices li{
+    counter-increment:p;
+    display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;
+    background:var(--paper);border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;
+  }
+  .practices li::before{
+    content:counter(p,decimal-leading-zero);
+    font-family:"Fraunces",serif;font-weight:800;font-size:22px;color:var(--accent);
+    line-height:1.3;
+  }
+  .practices strong{display:block;font-size:17px;margin-bottom:2px}
+  .practices span{color:var(--muted);font-size:15.5px}
+
+  /* Dos / Donts */
+  .avoid{
+    background:var(--red-soft);border-radius:14px;padding:20px 22px;
+  }
+  .avoid ul{list-style:none;display:grid;gap:10px}
+  .avoid li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+  .avoid li::before{
+    content:"✕";flex:none;width:22px;height:22px;border-radius:50%;
+    background:var(--red);color:#fff;font-size:12px;font-weight:700;
+    display:grid;place-items:center;margin-top:2px;
+  }
+
+  /* Templates */
+  .tpl{
+    background:var(--paper);border:1px solid var(--line);border-radius:16px;
+    overflow:hidden;margin-bottom:22px;
+  }
+  .tpl-head{
+    display:flex;justify-content:space-between;align-items:center;gap:12px;
+    padding:16px 20px;border-bottom:1px solid var(--line);
+  }
+  .tpl-head h3{font-family:"Fraunces",serif;font-weight:600;font-size:21px}
+  .tpl-head p{font-size:14px;color:var(--muted)}
+  .tag{
+    display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;
+    text-transform:uppercase;background:var(--accent-soft);color:var(--accent);
+    padding:3px 9px;border-radius:6px;margin-bottom:4px;
+  }
+  .copy{
+    flex:none;cursor:pointer;border:none;
+    background:var(--ink);color:#fff;font-family:inherit;font-weight:700;font-size:14px;
+    padding:10px 16px;border-radius:10px;transition:transform .1s, background .2s;
+  }
+  .copy:hover{transform:translateY(-1px)}
+  .copy.done{background:var(--green)}
+  pre{
+    margin:0;padding:20px;background:var(--code);color:#f3eee6;
+    font-family:"JetBrains Mono",ui-monospace,monospace;font-size:14px;line-height:1.7;
+    white-space:pre-wrap;word-wrap:break-word;
+  }
+  pre .ph{color:#ffb38f}
+
+  .tip{
+    display:flex;gap:12px;align-items:flex-start;
+    background:var(--green-soft);border-radius:12px;padding:14px 18px;font-size:15.5px;
+  }
+  .tip b{color:var(--green)}
+
+  footer{
+    margin-top:60px;padding-top:24px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;
+    color:var(--muted);font-size:14px;
+  }
+  footer .brand{font-size:13px}
+
+  @media (max-width:560px){
+    .wrap{padding:32px 16px 48px}
+    .stat{flex-direction:column;align-items:flex-start;gap:8px}
+    .tpl-head{flex-direction:column;align-items:flex-start}
+    .copy{width:100%}
+    pre{font-size:13px;padding:16px}
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <div class="brand"><span class="dot"></span>shiv4ngi.decodes</div>
+  <h1>How to ask for a referral <em>without looking desperate?</em></h1>
+  <p class="lede">A referral ask is a favour, so make it short, specific and easy to say yes to. Here's the playbook, plus two message formats you can copy and send.</p>
+
+  <div class="stat">
+    <b>~10×</b>
+    <p>Referred candidates are hired roughly 10 times more often than people who apply cold through a careers page. It's worth getting the ask right.</p>
+  </div>
+
+  <!-- Best practices -->
+  <section>
+    <div class="label">The playbook</div>
+    <h2>Best practices</h2>
+    <ol class="practices">
+      <li><div><strong>Pick the right person</strong><span>Not necessarily the most senior person. Someone on the team, an alum from your college, or an ex-colleague is a better bet.</span></div></li>
+      <li><div><strong>Find the role yourself</strong><span>Never ask "any openings?" Go to the careers page, pick the role, and share the job link and Job ID.</span></div></li>
+      <li><div><strong>Say the ask in the first message</strong><span>No "Hi, how are you?" followed by waiting. Say who you are and that you're asking for a referral, all in one message.</span></div></li>
+      <li><div><strong>Keep it short</strong><span>Under ~100 words: who you are, why you fit, then the ask. If they have to scroll, it's too long.</span></div></li>
+      <li><div><strong>Make it zero effort for them</strong><span>Include the job link, your resume link and a 2-line summary they can paste straight into the referral form.</span></div></li>
+      <li><div><strong>Ask before you apply</strong><span>A referral works best when it reaches the team before your application lands in the general pile. If you've already applied, say so.</span></div></li>
+      <li><div><strong>Make the ask clear</strong><span>"Can you help me?" is vague. "Would you be open to referring me for this role?" is clear.</span></div></li>
+      <li><div><strong>Give them an easy out</strong><span>One line like "Totally understand if it's not possible" makes you look confident, not needy.</span></div></li>
+      <li><div><strong>Follow up once, then move on</strong><span>Wait 5–7 working days and send one gentle nudge. No reply after that? Ask someone else.</span></div></li>
+      <li><div><strong>Close the loop</strong><span>Thank them whatever happens, and update them when you hear back. That's how one referral turns into a relationship.</span></div></li>
+    </ol>
+  </section>
+
+  <!-- Avoid -->
+  <section>
+    <div class="label">Red flags</div>
+    <h2>What makes you look desperate</h2>
+    <div class="avoid">
+      <ul>
+        <li>Copy-pasting the same generic message to 50 people</li>
+        <li>"Dear Sir/Ma'am", or not using their name at all</li>
+        <li>Telling your life story or making emotional pleas ("I really need this job")</li>
+        <li><span>Asking them for a <em>job</em> when you mean a <em>referral</em></span></li>
+        <li>Following up again and again, or messaging on multiple platforms</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Templates -->
+  <section>
+    <div class="label">Copy &amp; send</div>
+    <h2>Pick a format</h2>
+
+    <div class="tpl">
+      <div class="tpl-head">
+        <div>
+          <span class="tag">Option 1</span>
+          <h3>The Snapshot</h3>
+          <p>Structured and easy to scan. Best when they don't know you.</p>
+        </div>
+        <button class="copy" data-target="t1">Copy</button>
+      </div>
+<pre id="t1">Hi <span class="ph">[Name]</span>,
+
+I'm <span class="ph">[Your Name]</span>, a <span class="ph">[current role / final-year student]</span> with <span class="ph">[X yrs]</span> in <span class="ph">[domain]</span>. I came across the <span class="ph">[Role Title]</span> role at <span class="ph">[Company]</span> (Job ID: <span class="ph">[ID]</span>) and it closely matches my experience.
+
+Quick snapshot:
+• Core skills: <span class="ph">[Skill 1]</span>, <span class="ph">[Skill 2]</span>, <span class="ph">[Skill 3]</span>
+• <span class="ph">[Project 1]</span>: <span class="ph">[one line, with a result/number]</span>
+• <span class="ph">[Project 2]</span>: <span class="ph">[one line, with a result/number]</span>
+
+Would you be open to referring me? Resume and job link are below. Totally understand if it's not possible.
+
+Resume: <span class="ph">[link]</span>
+Job: <span class="ph">[link]</span>
+
+Thanks,
+<span class="ph">[Your Name]</span></pre>
+    </div>
+
+    <div class="tpl">
+      <div class="tpl-head">
+        <div>
+          <span class="tag">Option 2</span>
+          <h3>The Quick Ask</h3>
+          <p>A short DM. Best when you share something in common (college, ex-company, city).</p>
+        </div>
+        <button class="copy" data-target="t2">Copy</button>
+      </div>
+<pre id="t2">Hi <span class="ph">[Name]</span>, I'm <span class="ph">[Your Name]</span>, also from <span class="ph">[common ground: college / ex-company]</span>.
+
+I'm a <span class="ph">[role]</span> working on <span class="ph">[core skills]</span>. Recently I <span class="ph">[one strong project/result]</span>. I'm applying for the <span class="ph">[Role Title]</span> role at <span class="ph">[Company]</span> (Job ID: <span class="ph">[ID]</span>) and would really appreciate a referral if you're comfortable.
+
+Resume: <span class="ph">[link]</span> | Job: <span class="ph">[link]</span>
+
+No worries at all if not. Thanks!</pre>
+    </div>
+
+    <div class="tpl">
+      <div class="tpl-head">
+        <div>
+          <span class="tag">Follow-up</span>
+          <h3>The One Nudge</h3>
+          <p>Send once, 5–7 working days after your first message.</p>
+        </div>
+        <button class="copy" data-target="t3">Copy</button>
+      </div>
+<pre id="t3">Hi <span class="ph">[Name]</span>, just bumping this in case it got buried. Happy to share anything that makes the referral easier. No worries if it's not possible!</pre>
+    </div>
+
+    <div class="tip"><span>💡</span><p><b>Before you hit send:</b> replace every [bracket], check the person still works there, and make sure your resume link opens without asking for access.</p></div>
+  </section>
+
+  <footer>
+    <span>Save this for your next job hunt.</span>
+    <div class="brand"><span class="dot"></span>shiv4ngi.decodes</div>
+  </footer>
+</main>
+
+<script>
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = document.getElementById(btn.dataset.target).innerText;
+      var done = function(){
+        btn.textContent = 'Copied ✓';
+        btn.classList.add('done');
+        setTimeout(function(){ btn.textContent = 'Copy'; btn.classList.remove('done'); }, 1800);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(text); done(); });
+      } else { fallback(text); done(); }
+    });
+  });
+  function fallback(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch(e) {}
+    document.body.removeChild(ta);
+  }
+</script>
+</body>
+</html>
